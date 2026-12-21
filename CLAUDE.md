@@ -18,11 +18,12 @@
 ### AI Model Hierarchy
 
 - **Question Generation (`task === 'generate'`)**:
-  1. `gemini-4-hydrogen` (Primary)
-  2. `gemini-3.8-flash`
-  3. `gemini-3.6-flash`
-  4. `gemini-3.5-flash-lite`
-  5. `gemini-3.1-flash-lite`
+  1. `gemini-helium` (Primary)
+  2. `gemini-4-hydrogen`
+  3. `gemini-3.8-flash`
+  4. `gemini-3.6-flash`
+  5. `gemini-3.5-flash-lite`
+  6. `gemini-3.1-flash-lite`
 - **Grading & Feedback (`task === 'grade'`)**:
   1. `gemini-3.5-flash-lite`
   2. `gemini-3.1-flash-lite`
